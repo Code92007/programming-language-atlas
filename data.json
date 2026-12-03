@@ -1,0 +1,4272 @@
+{
+  "title": "编程语言关系知识图谱",
+  "groups": {
+    "systems": "系统与原生",
+    "apps": "企业与移动",
+    "web": "Web 与游戏脚本",
+    "science": "数据与科学计算",
+    "functional": "函数式与并发",
+    "query": "查询与数据建模",
+    "automation": "自动化与构建",
+    "industry": "行业、硬件与合约",
+    "history": "历史源头与设计参照"
+  },
+  "nodes": [
+    {
+      "id": "c",
+      "label": "C",
+      "group": "systems",
+      "note": "操作系统、驱动、嵌入式；许多语言通过 C ABI 接入原生库",
+      "historical": false,
+      "degree": 28,
+      "x": -72.05,
+      "y": -460.72,
+      "z": -345
+    },
+    {
+      "id": "cpp",
+      "label": "C++",
+      "group": "systems",
+      "note": "系统、游戏、数据库、低延迟服务；类、模板与 RAII",
+      "historical": false,
+      "degree": 18,
+      "x": 131.06,
+      "y": -579.63,
+      "z": -277
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "group": "systems",
+      "note": "系统与基础设施；所有权、借用检查与模式匹配",
+      "historical": false,
+      "degree": 16,
+      "x": -54.44,
+      "y": -592.95,
+      "z": -345
+    },
+    {
+      "id": "go",
+      "label": "Go / Golang",
+      "group": "systems",
+      "note": "云服务、网络与基础设施；GC、goroutine 与 channel",
+      "historical": false,
+      "degree": 5,
+      "x": 44.22,
+      "y": -375.9,
+      "z": -260
+    },
+    {
+      "id": "zig",
+      "label": "Zig",
+      "group": "systems",
+      "note": "原生与嵌入式；显式内存管理、comptime 与 C 互通",
+      "historical": false,
+      "degree": 1,
+      "x": 44.0,
+      "y": -611.41,
+      "z": -345
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "group": "systems",
+      "note": "原生应用；C 风格语法，支持 C 与部分 C++ 互操作",
+      "historical": false,
+      "degree": 3,
+      "x": -155.34,
+      "y": -629.53,
+      "z": -328
+    },
+    {
+      "id": "nim",
+      "label": "Nim",
+      "group": "systems",
+      "note": "原生工具与嵌入式；缩进语法、静态类型与多种编译后端",
+      "historical": false,
+      "degree": 8,
+      "x": 74.74,
+      "y": -474.34,
+      "z": -260
+    },
+    {
+      "id": "ada",
+      "label": "Ada",
+      "group": "systems",
+      "note": "航空、轨道交通等高可靠系统；强类型与契约",
+      "historical": false,
+      "degree": 3,
+      "x": -210.0,
+      "y": -537.14,
+      "z": -209
+    },
+    {
+      "id": "fortran",
+      "label": "Fortran",
+      "group": "systems",
+      "note": "数值计算、仿真与高性能计算",
+      "historical": false,
+      "degree": 3,
+      "x": -200.43,
+      "y": -397.93,
+      "z": -260
+    },
+    {
+      "id": "pascal",
+      "label": "Pascal",
+      "group": "systems",
+      "note": "结构化编程家族；工业软件中存在存量与现代实现",
+      "historical": false,
+      "degree": 5,
+      "x": -203.55,
+      "y": -685.9,
+      "z": -328
+    },
+    {
+      "id": "delphi",
+      "label": "Delphi / Object Pascal",
+      "group": "systems",
+      "note": "桌面、数据库及企业应用；Pascal 家族的对象扩展",
+      "historical": false,
+      "degree": 1,
+      "x": 210.0,
+      "y": -657.08,
+      "z": -294
+    },
+    {
+      "id": "objc",
+      "label": "Objective-C",
+      "group": "systems",
+      "note": "Apple 生态的存量应用；C 与消息发送式对象模型",
+      "historical": false,
+      "degree": 3,
+      "x": 29.07,
+      "y": -704.1,
+      "z": -226
+    },
+    {
+      "id": "asm",
+      "label": "汇编 / ASM",
+      "group": "systems",
+      "note": "指令集语言家族；启动、驱动、内核及性能关键路径",
+      "historical": false,
+      "degree": 1,
+      "x": 10.66,
+      "y": -538.92,
+      "z": -311
+    },
+    {
+      "id": "forth",
+      "label": "Forth",
+      "group": "systems",
+      "note": "栈式语言；嵌入式、设备与交互式固件工具",
+      "historical": false,
+      "degree": 1,
+      "x": -82.85,
+      "y": -412.07,
+      "z": -209
+    },
+    {
+      "id": "java",
+      "label": "Java",
+      "group": "apps",
+      "note": "企业后端与 JVM 生态；与 C/C++ 有词法和语法联系",
+      "historical": false,
+      "degree": 13,
+      "x": 640.62,
+      "y": -584.39,
+      "z": -280
+    },
+    {
+      "id": "kotlin",
+      "label": "Kotlin",
+      "group": "apps",
+      "note": "Android、后端与多平台；Java 互操作与空安全",
+      "historical": false,
+      "degree": 9,
+      "x": 454.36,
+      "y": -375.97,
+      "z": -144
+    },
+    {
+      "id": "csharp",
+      "label": "C#",
+      "group": "apps",
+      "note": "企业服务、桌面与游戏；.NET 生态",
+      "historical": false,
+      "degree": 8,
+      "x": 612.44,
+      "y": -412.54,
+      "z": -229
+    },
+    {
+      "id": "swift",
+      "label": "Swift",
+      "group": "apps",
+      "note": "Apple 应用及服务端；值类型、协议与原生互操作",
+      "historical": false,
+      "degree": 7,
+      "x": 360.0,
+      "y": -467.92,
+      "z": -161
+    },
+    {
+      "id": "cangjie",
+      "label": "仓颉 / Cangjie",
+      "group": "apps",
+      "note": "应用开发；func、let/var、类、接口与模式匹配",
+      "historical": false,
+      "degree": 3,
+      "x": 538.19,
+      "y": -701.81,
+      "z": -178
+    },
+    {
+      "id": "scala",
+      "label": "Scala",
+      "group": "apps",
+      "note": "JVM 后端与数据平台；面向对象结合函数式",
+      "historical": false,
+      "degree": 5,
+      "x": 375.88,
+      "y": -670.07,
+      "z": -110
+    },
+    {
+      "id": "groovy",
+      "label": "Groovy",
+      "group": "apps",
+      "note": "JVM 自动化、构建与业务脚本",
+      "historical": false,
+      "degree": 2,
+      "x": 665.04,
+      "y": -509.26,
+      "z": -161
+    },
+    {
+      "id": "dart",
+      "label": "Dart",
+      "group": "apps",
+      "note": "Flutter 应用；原生、JavaScript 与 WebAssembly 编译目标",
+      "historical": false,
+      "degree": 3,
+      "x": 763.23,
+      "y": -392.39,
+      "z": -127
+    },
+    {
+      "id": "fsharp",
+      "label": "F#",
+      "group": "apps",
+      "note": "ML 风格的 .NET 函数式语言",
+      "historical": false,
+      "degree": 3,
+      "x": 507.31,
+      "y": -540.67,
+      "z": -178
+    },
+    {
+      "id": "vbnet",
+      "label": "Visual Basic .NET",
+      "group": "apps",
+      "note": "BASIC 家族的 .NET 企业及桌面语言",
+      "historical": false,
+      "degree": 3,
+      "x": 745.16,
+      "y": -704.03,
+      "z": -212
+    },
+    {
+      "id": "apex",
+      "label": "Apex",
+      "group": "apps",
+      "note": "Salesforce 业务逻辑；Java 风格语法与平台数据访问",
+      "historical": false,
+      "degree": 2,
+      "x": 780.0,
+      "y": -547.74,
+      "z": -263
+    },
+    {
+      "id": "js",
+      "label": "JavaScript",
+      "group": "web",
+      "note": "浏览器与服务端；与 Java 并非父子语言",
+      "historical": false,
+      "degree": 20,
+      "x": 395.96,
+      "y": -35.46,
+      "z": -198
+    },
+    {
+      "id": "ts",
+      "label": "TypeScript",
+      "group": "web",
+      "note": "JavaScript 的静态类型扩展；通常擦除类型后输出 JS",
+      "historical": false,
+      "degree": 3,
+      "x": 673.89,
+      "y": -90.81,
+      "z": -215
+    },
+    {
+      "id": "php",
+      "label": "PHP",
+      "group": "web",
+      "note": "Web 后端；语法借鉴 C、Java 与 Perl",
+      "historical": false,
+      "degree": 4,
+      "x": 727.12,
+      "y": 57.1,
+      "z": -62
+    },
+    {
+      "id": "ruby",
+      "label": "Ruby",
+      "group": "web",
+      "note": "Web、自动化与业务应用；对象模型与代码块",
+      "historical": false,
+      "degree": 9,
+      "x": 600.15,
+      "y": 33.07,
+      "z": -45
+    },
+    {
+      "id": "perl",
+      "label": "Perl",
+      "group": "web",
+      "note": "文本处理、运维与企业存量脚本",
+      "historical": false,
+      "degree": 5,
+      "x": 647.09,
+      "y": -36.17,
+      "z": -113
+    },
+    {
+      "id": "raku",
+      "label": "Raku",
+      "group": "web",
+      "note": "源于 Perl 6 项目，已成为独立语言",
+      "historical": false,
+      "degree": 1,
+      "x": 605.83,
+      "y": 65.51,
+      "z": -113
+    },
+    {
+      "id": "lua",
+      "label": "Lua",
+      "group": "web",
+      "note": "游戏与应用内嵌脚本；小型运行时和 C API",
+      "historical": false,
+      "degree": 4,
+      "x": 557.1,
+      "y": -103.01,
+      "z": -164
+    },
+    {
+      "id": "luau",
+      "label": "Luau",
+      "group": "web",
+      "note": "基于 Lua 5.1 演进，增加渐进类型等机制",
+      "historical": false,
+      "degree": 1,
+      "x": 536.35,
+      "y": 13.4,
+      "z": -45
+    },
+    {
+      "id": "crystal",
+      "label": "Crystal",
+      "group": "web",
+      "note": "Ruby 风格语法，静态类型并编译为原生程序",
+      "historical": false,
+      "degree": 2,
+      "x": 722.85,
+      "y": 164.41,
+      "z": -215
+    },
+    {
+      "id": "haxe",
+      "label": "Haxe",
+      "group": "web",
+      "note": "游戏与跨平台开发；支持多个源语言编译目标",
+      "historical": false,
+      "degree": 6,
+      "x": 747.17,
+      "y": -77.1,
+      "z": -147
+    },
+    {
+      "id": "actionscript",
+      "label": "ActionScript",
+      "group": "web",
+      "note": "ECMAScript 家族；AIR 等存量应用",
+      "historical": false,
+      "degree": 1,
+      "x": 558.41,
+      "y": -73.44,
+      "z": -198
+    },
+    {
+      "id": "coffee",
+      "label": "CoffeeScript",
+      "group": "web",
+      "note": "面向 JavaScript 的简洁语法层；仍见于存量项目",
+      "historical": false,
+      "degree": 2,
+      "x": 434.73,
+      "y": -160.24,
+      "z": -215
+    },
+    {
+      "id": "elm",
+      "label": "Elm",
+      "group": "web",
+      "note": "函数式前端语言；编译为 JavaScript",
+      "historical": false,
+      "degree": 2,
+      "x": 392.83,
+      "y": 116.72,
+      "z": -45
+    },
+    {
+      "id": "purescript",
+      "label": "PureScript",
+      "group": "web",
+      "note": "Haskell 风格的类型化函数式语言；常编译为 JS",
+      "historical": false,
+      "degree": 2,
+      "x": 493.82,
+      "y": 170.0,
+      "z": -130
+    },
+    {
+      "id": "rescript",
+      "label": "ReScript",
+      "group": "web",
+      "note": "源于 OCaml/ML 编译器传统；面向 JS 生态",
+      "historical": false,
+      "degree": 3,
+      "x": 515.89,
+      "y": 69.87,
+      "z": -96
+    },
+    {
+      "id": "reason",
+      "label": "Reason",
+      "group": "web",
+      "note": "OCaml 的另一种语法及工具链",
+      "historical": false,
+      "degree": 1,
+      "x": 667.51,
+      "y": -170.0,
+      "z": -45
+    },
+    {
+      "id": "hack",
+      "label": "Hack",
+      "group": "web",
+      "note": "从 PHP 体系发展；HHVM 与渐进类型",
+      "historical": false,
+      "degree": 1,
+      "x": 675.3,
+      "y": -3.97,
+      "z": -215
+    },
+    {
+      "id": "gdscript",
+      "label": "GDScript",
+      "group": "web",
+      "note": "Godot 脚本；缩进语法像 Python，但不是其派生语言",
+      "historical": false,
+      "degree": 1,
+      "x": 500.02,
+      "y": -17.02,
+      "z": -113
+    },
+    {
+      "id": "squirrel",
+      "label": "Squirrel",
+      "group": "web",
+      "note": "游戏嵌入式脚本；C/C++ 风格语法",
+      "historical": false,
+      "degree": 2,
+      "x": 607.47,
+      "y": 145.21,
+      "z": -96
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "group": "science",
+      "note": "自动化、数据、AI 与后端；缩进、动态类型与庞大库生态",
+      "historical": false,
+      "degree": 21,
+      "x": 30.51,
+      "y": 572.47,
+      "z": -99
+    },
+    {
+      "id": "julia",
+      "label": "Julia",
+      "group": "science",
+      "note": "科学计算与数值应用；多重派发与即时编译",
+      "historical": false,
+      "degree": 9,
+      "x": 145.1,
+      "y": 652.97,
+      "z": -65
+    },
+    {
+      "id": "r",
+      "label": "R",
+      "group": "science",
+      "note": "统计分析与可视化；与 S 有直接历史联系",
+      "historical": false,
+      "degree": 6,
+      "x": 46.81,
+      "y": 452.74,
+      "z": -82
+    },
+    {
+      "id": "matlab",
+      "label": "MATLAB",
+      "group": "science",
+      "note": "工程、控制与数值计算；矩阵表达与工具箱",
+      "historical": false,
+      "degree": 6,
+      "x": 177.39,
+      "y": 493.78,
+      "z": 3
+    },
+    {
+      "id": "octave",
+      "label": "GNU Octave",
+      "group": "science",
+      "note": "数值计算；大量语法以 MATLAB 兼容为目标",
+      "historical": false,
+      "degree": 1,
+      "x": 194.96,
+      "y": 426.71,
+      "z": -82
+    },
+    {
+      "id": "sas",
+      "label": "SAS",
+      "group": "science",
+      "note": "企业统计、医药及数据处理",
+      "historical": false,
+      "degree": 1,
+      "x": -58.29,
+      "y": 583.41,
+      "z": -14
+    },
+    {
+      "id": "stata",
+      "label": "Stata",
+      "group": "science",
+      "note": "计量、社会科学及统计分析",
+      "historical": false,
+      "degree": 1,
+      "x": -58.29,
+      "y": 513.76,
+      "z": -116
+    },
+    {
+      "id": "mojo",
+      "label": "Mojo",
+      "group": "science",
+      "note": "Python 风格语法与系统级能力；AI 计算生态",
+      "historical": false,
+      "degree": 4,
+      "x": -121.84,
+      "y": 464.45,
+      "z": -14
+    },
+    {
+      "id": "cython",
+      "label": "Cython",
+      "group": "science",
+      "note": "Python 的扩展语言；静态类型与 C/C++ 调用",
+      "historical": false,
+      "degree": 3,
+      "x": -210.0,
+      "y": 583.99,
+      "z": -133
+    },
+    {
+      "id": "wolfram",
+      "label": "Wolfram Language",
+      "group": "science",
+      "note": "符号计算、算法与科学计算",
+      "historical": false,
+      "degree": 1,
+      "x": 210.0,
+      "y": 583.41,
+      "z": -133
+    },
+    {
+      "id": "q",
+      "label": "q / kdb+",
+      "group": "science",
+      "note": "金融时序数据与分析；q-sql 查询表达",
+      "historical": false,
+      "degree": 1,
+      "x": -72.37,
+      "y": 653.29,
+      "z": -99
+    },
+    {
+      "id": "commonlisp",
+      "label": "Common Lisp",
+      "group": "functional",
+      "note": "Lisp 方言；符号处理、宏与工程系统",
+      "historical": false,
+      "degree": 1,
+      "x": 193.33,
+      "y": -143.98,
+      "z": -85
+    },
+    {
+      "id": "scheme",
+      "label": "Scheme",
+      "group": "functional",
+      "note": "Lisp 方言；词法作用域与精简核心",
+      "historical": false,
+      "degree": 5,
+      "x": -61.79,
+      "y": -4.24,
+      "z": -51
+    },
+    {
+      "id": "racket",
+      "label": "Racket",
+      "group": "functional",
+      "note": "Scheme/Lisp 传统；语言构建与领域专用语言",
+      "historical": false,
+      "degree": 1,
+      "x": 51.67,
+      "y": 62.07,
+      "z": 34
+    },
+    {
+      "id": "clojure",
+      "label": "Clojure",
+      "group": "functional",
+      "note": "JVM 上的 Lisp；不可变数据与 Java 互通",
+      "historical": false,
+      "degree": 2,
+      "x": 210.0,
+      "y": 27.67,
+      "z": 51
+    },
+    {
+      "id": "sml",
+      "label": "Standard ML",
+      "group": "functional",
+      "note": "ML 家族；代数数据类型、模块与模式匹配",
+      "historical": false,
+      "degree": 2,
+      "x": 127.88,
+      "y": 160.5,
+      "z": -51
+    },
+    {
+      "id": "ocaml",
+      "label": "OCaml",
+      "group": "functional",
+      "note": "ML 家族；类型推断、模块、对象与函数式",
+      "historical": false,
+      "degree": 7,
+      "x": 63.99,
+      "y": 8.51,
+      "z": 34
+    },
+    {
+      "id": "haskell",
+      "label": "Haskell",
+      "group": "functional",
+      "note": "纯函数式、惰性求值与类型类",
+      "historical": false,
+      "degree": 5,
+      "x": -82.16,
+      "y": 154.59,
+      "z": -34
+    },
+    {
+      "id": "erlang",
+      "label": "Erlang",
+      "group": "functional",
+      "note": "电信与分布式服务；BEAM、消息传递与容错",
+      "historical": false,
+      "degree": 4,
+      "x": -208.36,
+      "y": 93.48,
+      "z": 17
+    },
+    {
+      "id": "elixir",
+      "label": "Elixir",
+      "group": "functional",
+      "note": "BEAM 生态；宏、管道与分布式应用",
+      "historical": false,
+      "degree": 3,
+      "x": -96.11,
+      "y": -160.5,
+      "z": -17
+    },
+    {
+      "id": "gleam",
+      "label": "Gleam",
+      "group": "functional",
+      "note": "静态类型函数式语言；BEAM 或 JS 目标",
+      "historical": false,
+      "degree": 4,
+      "x": 43.55,
+      "y": -153.09,
+      "z": -68
+    },
+    {
+      "id": "prolog",
+      "label": "Prolog",
+      "group": "functional",
+      "note": "逻辑编程；规则、推理、约束与语言处理",
+      "historical": false,
+      "degree": 2,
+      "x": -210.0,
+      "y": -108.22,
+      "z": 85
+    },
+    {
+      "id": "sql",
+      "label": "SQL",
+      "group": "query",
+      "note": "关系数据查询语言家族；此节点表示共同基础，而非某一厂商版本",
+      "historical": false,
+      "degree": 12,
+      "x": 644.69,
+      "y": 415.41,
+      "z": 82
+    },
+    {
+      "id": "plsql",
+      "label": "PL/SQL",
+      "group": "query",
+      "note": "Oracle 的 SQL 过程式扩展",
+      "historical": false,
+      "degree": 1,
+      "x": 438.78,
+      "y": 478.98,
+      "z": 82
+    },
+    {
+      "id": "tsql",
+      "label": "T-SQL",
+      "group": "query",
+      "note": "SQL Server / Azure SQL 的 SQL 方言",
+      "historical": false,
+      "degree": 1,
+      "x": 588.75,
+      "y": 687.62,
+      "z": -3
+    },
+    {
+      "id": "plpgsql",
+      "label": "PL/pgSQL",
+      "group": "query",
+      "note": "PostgreSQL 的 SQL 过程语言",
+      "historical": false,
+      "degree": 1,
+      "x": 488.77,
+      "y": 392.05,
+      "z": -3
+    },
+    {
+      "id": "dax",
+      "label": "DAX",
+      "group": "query",
+      "note": "Power BI / Analysis Services 的分析表达式语言",
+      "historical": false,
+      "degree": 2,
+      "x": 780.0,
+      "y": 426.82,
+      "z": 133
+    },
+    {
+      "id": "m",
+      "label": "Power Query M",
+      "group": "query",
+      "note": "Power Query 数据转换；函数式表达式语言",
+      "historical": false,
+      "degree": 1,
+      "x": 647.43,
+      "y": 513.76,
+      "z": 150
+    },
+    {
+      "id": "kql",
+      "label": "KQL / Kusto",
+      "group": "query",
+      "note": "日志、遥测与分析查询；管道表达式",
+      "historical": false,
+      "degree": 1,
+      "x": 633.3,
+      "y": 600.69,
+      "z": 133
+    },
+    {
+      "id": "cypher",
+      "label": "Cypher",
+      "group": "query",
+      "note": "属性图查询；声明式模式匹配",
+      "historical": false,
+      "degree": 1,
+      "x": 438.78,
+      "y": 635.46,
+      "z": 14
+    },
+    {
+      "id": "graphql",
+      "label": "GraphQL",
+      "group": "query",
+      "note": "API 查询与类型系统；不是 SQL 方言",
+      "historical": false,
+      "degree": 2,
+      "x": 360.0,
+      "y": 566.79,
+      "z": 31
+    },
+    {
+      "id": "soql",
+      "label": "SOQL",
+      "group": "query",
+      "note": "Salesforce 对象查询语言；SQL 风格的受限查询",
+      "historical": false,
+      "degree": 2,
+      "x": 713.18,
+      "y": 687.95,
+      "z": 99
+    },
+    {
+      "id": "sh",
+      "label": "Bourne shell / sh",
+      "group": "automation",
+      "note": "Unix shell 语言传统；此节点也代表兼容脚本基础",
+      "historical": false,
+      "degree": 3,
+      "x": -422.73,
+      "y": -28.6,
+      "z": 215
+    },
+    {
+      "id": "bash",
+      "label": "Bash",
+      "group": "automation",
+      "note": "Bourne shell 的兼容扩展",
+      "historical": false,
+      "degree": 2,
+      "x": -536.05,
+      "y": 42.91,
+      "z": 164
+    },
+    {
+      "id": "zsh",
+      "label": "Zsh",
+      "group": "automation",
+      "note": "Unix shell；交互式使用与脚本",
+      "historical": false,
+      "degree": 2,
+      "x": -451.21,
+      "y": -105.57,
+      "z": 45
+    },
+    {
+      "id": "powershell",
+      "label": "PowerShell",
+      "group": "automation",
+      "note": "以 .NET 对象为管道数据的跨平台自动化",
+      "historical": false,
+      "degree": 2,
+      "x": -727.86,
+      "y": 124.9,
+      "z": 113
+    },
+    {
+      "id": "awk",
+      "label": "AWK",
+      "group": "automation",
+      "note": "模式—动作式文本与记录处理",
+      "historical": false,
+      "degree": 1,
+      "x": -543.03,
+      "y": -75.75,
+      "z": 113
+    },
+    {
+      "id": "tcl",
+      "label": "Tcl",
+      "group": "automation",
+      "note": "嵌入式命令语言；EDA、测试与自动化",
+      "historical": false,
+      "degree": 1,
+      "x": -539.87,
+      "y": 170.0,
+      "z": 113
+    },
+    {
+      "id": "vba",
+      "label": "VBA",
+      "group": "automation",
+      "note": "Office 等宿主的 BASIC 家族宏语言",
+      "historical": false,
+      "degree": 2,
+      "x": -622.08,
+      "y": 3.53,
+      "z": 130
+    },
+    {
+      "id": "starlark",
+      "label": "Starlark",
+      "group": "automation",
+      "note": "Python 风格的受限配置语言；Bazel 等构建系统",
+      "historical": false,
+      "degree": 1,
+      "x": -721.73,
+      "y": -170.0,
+      "z": 215
+    },
+    {
+      "id": "autolisp",
+      "label": "AutoLISP",
+      "group": "automation",
+      "note": "AutoCAD 的 Lisp 方言与自动化语言",
+      "historical": false,
+      "degree": 1,
+      "x": -412.14,
+      "y": 57.37,
+      "z": 62
+    },
+    {
+      "id": "cobol",
+      "label": "COBOL",
+      "group": "industry",
+      "note": "金融、政企及大型机的业务系统",
+      "historical": false,
+      "degree": 2,
+      "x": -704.07,
+      "y": 442.87,
+      "z": 280
+    },
+    {
+      "id": "rpg",
+      "label": "RPG",
+      "group": "industry",
+      "note": "IBM i 的业务应用与存量系统",
+      "historical": false,
+      "degree": 2,
+      "x": -601.31,
+      "y": 473.12,
+      "z": 280
+    },
+    {
+      "id": "abap",
+      "label": "ABAP",
+      "group": "industry",
+      "note": "SAP 业务系统；内建 ABAP SQL",
+      "historical": false,
+      "degree": 1,
+      "x": -553.46,
+      "y": 370.0,
+      "z": 246
+    },
+    {
+      "id": "pli",
+      "label": "PL/I",
+      "group": "industry",
+      "note": "大型机业务与系统应用；支持 SQL 等集成",
+      "historical": false,
+      "degree": 1,
+      "x": -458.21,
+      "y": 480.42,
+      "z": 212
+    },
+    {
+      "id": "cuda",
+      "label": "CUDA C++",
+      "group": "industry",
+      "note": "GPU 编程；C++ 的 CUDA 扩展",
+      "historical": false,
+      "degree": 1,
+      "x": -533.56,
+      "y": 532.79,
+      "z": 212
+    },
+    {
+      "id": "opencl",
+      "label": "OpenCL C",
+      "group": "industry",
+      "note": "异构设备内核语言；以 C99 为基础扩展",
+      "historical": false,
+      "degree": 1,
+      "x": -589.79,
+      "y": 698.07,
+      "z": 161
+    },
+    {
+      "id": "verilog",
+      "label": "Verilog",
+      "group": "industry",
+      "note": "数字硬件设计与仿真",
+      "historical": false,
+      "degree": 3,
+      "x": -702.8,
+      "y": 710.0,
+      "z": 127
+    },
+    {
+      "id": "systemverilog",
+      "label": "SystemVerilog",
+      "group": "industry",
+      "note": "扩展 Verilog，涵盖硬件设计与验证",
+      "historical": false,
+      "degree": 1,
+      "x": -373.05,
+      "y": 687.52,
+      "z": 229
+    },
+    {
+      "id": "vhdl",
+      "label": "VHDL",
+      "group": "industry",
+      "note": "数字硬件描述、仿真与综合",
+      "historical": false,
+      "degree": 2,
+      "x": -491.29,
+      "y": 704.87,
+      "z": 127
+    },
+    {
+      "id": "st",
+      "label": "Structured Text / ST",
+      "group": "industry",
+      "note": "IEC 61131-3 的文本式 PLC 编程语言",
+      "historical": false,
+      "degree": 3,
+      "x": -425.47,
+      "y": 620.43,
+      "z": 110
+    },
+    {
+      "id": "ladder",
+      "label": "Ladder Diagram / LD",
+      "group": "industry",
+      "note": "IEC 61131-3 的图形化梯形图语言",
+      "historical": false,
+      "degree": 2,
+      "x": -414.16,
+      "y": 412.98,
+      "z": 178
+    },
+    {
+      "id": "fbd",
+      "label": "Function Block Diagram",
+      "group": "industry",
+      "note": "IEC 61131-3 的图形化功能块语言",
+      "historical": false,
+      "degree": 2,
+      "x": -391.83,
+      "y": 546.95,
+      "z": 161
+    },
+    {
+      "id": "labview",
+      "label": "LabVIEW G",
+      "group": "industry",
+      "note": "图形化数据流语言；测试、测量与自动化",
+      "historical": false,
+      "degree": 1,
+      "x": -766.29,
+      "y": 496.61,
+      "z": 263
+    },
+    {
+      "id": "solidity",
+      "label": "Solidity",
+      "group": "industry",
+      "note": "EVM 智能合约；受 C++、Python、JS 影响",
+      "historical": false,
+      "degree": 5,
+      "x": -621.25,
+      "y": 604.14,
+      "z": 127
+    },
+    {
+      "id": "vyper",
+      "label": "Vyper",
+      "group": "industry",
+      "note": "EVM 智能合约；Python 风格语法",
+      "historical": false,
+      "degree": 2,
+      "x": -766.95,
+      "y": 610.39,
+      "z": 195
+    },
+    {
+      "id": "move",
+      "label": "Move",
+      "group": "industry",
+      "note": "面向链上资源的合约语言；独立类型与资源规则",
+      "historical": false,
+      "degree": 2,
+      "x": -673.32,
+      "y": 529.7,
+      "z": 280
+    },
+    {
+      "id": "bcpl",
+      "label": "BCPL",
+      "group": "history",
+      "note": "历史节点：B 和 C 的早期语言背景",
+      "historical": true,
+      "degree": 1,
+      "x": -521.4,
+      "y": -432.69,
+      "z": 345
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "group": "history",
+      "note": "历史节点：C 的直接前身",
+      "historical": true,
+      "degree": 2,
+      "x": -745.98,
+      "y": -707.83,
+      "z": 345
+    },
+    {
+      "id": "algol",
+      "label": "ALGOL 家族",
+      "group": "history",
+      "note": "历史节点：多种结构化语言的共同背景",
+      "historical": true,
+      "degree": 1,
+      "x": -500.69,
+      "y": -709.16,
+      "z": 345
+    },
+    {
+      "id": "simula",
+      "label": "Simula",
+      "group": "history",
+      "note": "历史节点：类与面向对象的重要来源",
+      "historical": true,
+      "degree": 1,
+      "x": -385.0,
+      "y": -532.73,
+      "z": 209
+    },
+    {
+      "id": "smalltalk",
+      "label": "Smalltalk",
+      "group": "history",
+      "note": "设计参照；也仍存在商业实现及存量应用",
+      "historical": true,
+      "degree": 2,
+      "x": -628.79,
+      "y": -600.21,
+      "z": 311
+    },
+    {
+      "id": "abc",
+      "label": "ABC",
+      "group": "history",
+      "note": "历史节点：Python 缩进和高层数据类型的灵感来源",
+      "historical": true,
+      "degree": 1,
+      "x": -749.83,
+      "y": -579.44,
+      "z": 311
+    },
+    {
+      "id": "modula",
+      "label": "Modula 家族",
+      "group": "history",
+      "note": "历史/设计参照；包含 Modula-2 与 Modula-3，不合并其机制",
+      "historical": true,
+      "degree": 4,
+      "x": -501.3,
+      "y": -577.16,
+      "z": 243
+    },
+    {
+      "id": "cyclone",
+      "label": "Cyclone",
+      "group": "history",
+      "note": "历史研究节点：安全 C 与区域内存管理",
+      "historical": true,
+      "degree": 1,
+      "x": -385.33,
+      "y": -688.34,
+      "z": 192
+    },
+    {
+      "id": "s",
+      "label": "S",
+      "group": "history",
+      "note": "历史节点：R 的直接设计参照",
+      "historical": true,
+      "degree": 1,
+      "x": -428.14,
+      "y": -390.71,
+      "z": 260
+    },
+    {
+      "id": "basic",
+      "label": "BASIC 家族",
+      "group": "history",
+      "note": "历史/存量语言家族：VB.NET 和 VBA 的背景",
+      "historical": true,
+      "degree": 2,
+      "x": -755.0,
+      "y": -423.89,
+      "z": 311
+    },
+    {
+      "id": "lisp",
+      "label": "Lisp 家族",
+      "group": "history",
+      "note": "历史与家族节点；Common Lisp、Scheme 等并非同一语言",
+      "historical": true,
+      "degree": 6,
+      "x": -613.87,
+      "y": -710.0,
+      "z": 175
+    },
+    {
+      "id": "ml",
+      "label": "ML 家族",
+      "group": "history",
+      "note": "历史与家族节点；SML、OCaml、F# 等的共同传统",
+      "historical": true,
+      "degree": 3,
+      "x": -588.21,
+      "y": -483.96,
+      "z": 311
+    },
+    {
+      "id": "self",
+      "label": "Self",
+      "group": "history",
+      "note": "历史研究节点：JavaScript 原型模型的来源之一",
+      "historical": true,
+      "degree": 1,
+      "x": -624.23,
+      "y": -370.0,
+      "z": 311
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "bcpl",
+      "target": "b",
+      "kind": "derive",
+      "label": "历史前身",
+      "detail": "B 从 BCPL 的传统发展而来。",
+      "refs": [
+        "c"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e2",
+      "source": "b",
+      "target": "c",
+      "kind": "derive",
+      "label": "直接前身",
+      "detail": "C 在 B 的基础上发展，加入类型等机制。",
+      "refs": [
+        "c"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e3",
+      "source": "c",
+      "target": "cpp",
+      "kind": "derive",
+      "label": "对象与泛型扩展",
+      "detail": "C++ 从 C with Classes 发展而来；现代 C 与 C++ 不是完全兼容的集合关系。",
+      "refs": [
+        "cpp"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e4",
+      "source": "simula",
+      "target": "cpp",
+      "kind": "influence",
+      "label": "类与对象",
+      "detail": "C++ 的类设计受到 Simula 的影响。",
+      "refs": [
+        "cpp"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e5",
+      "source": "algol",
+      "target": "pascal",
+      "kind": "influence",
+      "label": "结构化传统",
+      "detail": "Pascal 与 ALGOL 传统的结构化语法、类型及块结构有历史联系。",
+      "refs": [
+        "pascal"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e6",
+      "source": "pascal",
+      "target": "delphi",
+      "kind": "derive",
+      "label": "Object Pascal",
+      "detail": "Delphi 语言属于 Object Pascal 传统。",
+      "refs": [
+        "delphi"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e7",
+      "source": "pascal",
+      "target": "modula",
+      "kind": "influence",
+      "label": "模块化传统",
+      "detail": "这里比较 Pascal 与 Modula 家族的结构化/模块化传统，不把 Modula-2 和 Modula-3 当作同一种语言。",
+      "refs": [
+        "go",
+        "nim"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e8",
+      "source": "c",
+      "target": "objc",
+      "kind": "derive",
+      "label": "C 加对象机制",
+      "detail": "Objective-C 在 C 的基础上引入对象与消息发送。",
+      "refs": [
+        "objc"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e9",
+      "source": "smalltalk",
+      "target": "objc",
+      "kind": "influence",
+      "label": "消息式对象模型",
+      "detail": "Objective-C 的对象消息模型具有 Smalltalk 传统。",
+      "refs": [
+        "objc"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e10",
+      "source": "c",
+      "target": "java",
+      "kind": "influence",
+      "label": "词法与语法",
+      "detail": "JLS 明确说明 Java 的词法结构以 C 和 C++ 为基础。",
+      "refs": [
+        "java"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e11",
+      "source": "cpp",
+      "target": "java",
+      "kind": "influence",
+      "label": "词法与语法",
+      "detail": "Java 取用部分 C++ 风格语法，但类型和运行时组织不同。",
+      "refs": [
+        "java"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e12",
+      "source": "java",
+      "target": "csharp",
+      "kind": "similar",
+      "label": "类与接口写法",
+      "detail": "大括号、类和接口等写法相似；本边不是直接派生结论。",
+      "refs": [
+        "csharp"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e13",
+      "source": "java",
+      "target": "kotlin",
+      "kind": "influence",
+      "label": "务实语言设计",
+      "detail": "Kotlin 官方列出的灵感之一。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e14",
+      "source": "csharp",
+      "target": "kotlin",
+      "kind": "influence",
+      "label": "语言设计借鉴",
+      "detail": "Kotlin 官方列出的灵感之一。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e15",
+      "source": "scala",
+      "target": "kotlin",
+      "kind": "influence",
+      "label": "语言设计借鉴",
+      "detail": "Kotlin 官方列出的灵感之一。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e16",
+      "source": "groovy",
+      "target": "kotlin",
+      "kind": "influence",
+      "label": "语言设计借鉴",
+      "detail": "Kotlin 官方列出的灵感之一。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e17",
+      "source": "js",
+      "target": "kotlin",
+      "kind": "influence",
+      "label": "语言设计借鉴",
+      "detail": "Kotlin FAQ 列出的设计灵感之一。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e18",
+      "source": "java",
+      "target": "kotlin",
+      "kind": "ecosystem",
+      "label": "Java 互操作",
+      "detail": "Java 与 Kotlin/JVM 可互相调用；不是所有 Kotlin 平台都使用 JVM。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e19",
+      "source": "java",
+      "target": "scala",
+      "kind": "ecosystem",
+      "label": "JVM / Java 库",
+      "detail": "Scala/JVM 与 Java 生态互通。",
+      "refs": [
+        "scala"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e20",
+      "source": "java",
+      "target": "groovy",
+      "kind": "ecosystem",
+      "label": "JVM / Java 库",
+      "detail": "Groovy 可使用 Java 类库并与 Java 代码协作。",
+      "refs": [
+        "groovy"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e21",
+      "source": "java",
+      "target": "clojure",
+      "kind": "ecosystem",
+      "label": "JVM 互通",
+      "detail": "Clojure 设计目标包括与 JVM 和 Java 生态共生。",
+      "refs": [
+        "clojure"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e22",
+      "source": "scala",
+      "target": "ocaml",
+      "kind": "similar",
+      "label": "ADT 与模式匹配",
+      "detail": "两者都有代数数据类型、模式匹配和类型推断；并非相同类型系统。",
+      "refs": [
+        "ocaml",
+        "scala"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e23",
+      "source": "scala",
+      "target": "haskell",
+      "kind": "similar",
+      "label": "函数式与类型抽象",
+      "detail": "函数式表达和类型抽象有相似之处；Scala 并非纯函数式语言。",
+      "refs": [
+        "scala",
+        "haskell"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e24",
+      "source": "csharp",
+      "target": "fsharp",
+      "kind": "ecosystem",
+      "label": ".NET 互通",
+      "detail": "F# 与 C# 同属 .NET 生态，可通过符合平台约束的 API 互通。",
+      "refs": [
+        "clr",
+        "fsharp"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e25",
+      "source": "csharp",
+      "target": "vbnet",
+      "kind": "ecosystem",
+      "label": ".NET 互通",
+      "detail": "C# 与 VB.NET 基于 CLR 与公共类型系统协作。",
+      "refs": [
+        "clr",
+        "vb"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e26",
+      "source": "csharp",
+      "target": "powershell",
+      "kind": "ecosystem",
+      "label": ".NET 对象",
+      "detail": "PowerShell 可使用 .NET 类型与对象；并非 C# 的派生语言。",
+      "refs": [
+        "powershell"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e27",
+      "source": "basic",
+      "target": "vbnet",
+      "kind": "derive",
+      "label": "BASIC 家族",
+      "detail": "VB.NET 属于 Visual Basic / BASIC 传统，运行于 .NET。",
+      "refs": [
+        "vb"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e28",
+      "source": "basic",
+      "target": "vba",
+      "kind": "derive",
+      "label": "BASIC 家族",
+      "detail": "VBA 属于 Visual Basic / BASIC 传统，用于宿主自动化。",
+      "refs": [
+        "vba"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e29",
+      "source": "vbnet",
+      "target": "vba",
+      "kind": "similar",
+      "label": "语法亲缘",
+      "detail": "同属 Visual Basic 传统，但运行时、宿主 API 与语言能力不同。",
+      "refs": [
+        "vb",
+        "vba"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e30",
+      "source": "java",
+      "target": "apex",
+      "kind": "influence",
+      "label": "Java 风格语法",
+      "detail": "Salesforce 官方说明 Apex 以 Java 语法为基础。",
+      "refs": [
+        "apex"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e31",
+      "source": "java",
+      "target": "dart",
+      "kind": "similar",
+      "label": "类与泛型写法",
+      "detail": "静态类型、类、泛型及大括号写法有相似之处，不是 Java 方言。",
+      "refs": [
+        "java",
+        "dart"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e32",
+      "source": "csharp",
+      "target": "dart",
+      "kind": "similar",
+      "label": "现代 OO 写法",
+      "detail": "类、泛型、异步等常见写法可类比，语义及运行时不同。",
+      "refs": [
+        "csharp",
+        "dart"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e33",
+      "source": "kotlin",
+      "target": "swift",
+      "kind": "similar",
+      "label": "可空类型与简洁语法",
+      "detail": "不可变/可变声明、类型后置、可空类型等表面语法相似。",
+      "refs": [
+        "kotlinsyntax",
+        "swiftsyntax"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e34",
+      "source": "kotlin",
+      "target": "cangjie",
+      "kind": "similar",
+      "label": "现代静态语法",
+      "detail": "类、接口、类型后置等写法相似；不能据此断言继承关系。",
+      "refs": [
+        "kotlinsyntax",
+        "cangjie"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e35",
+      "source": "swift",
+      "target": "cangjie",
+      "kind": "similar",
+      "label": "func 与 let/var",
+      "detail": "二者使用 func 与 let/var 等相似关键词，细节和语义仍不同。",
+      "refs": [
+        "swiftsyntax",
+        "cangjie"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e36",
+      "source": "swift",
+      "target": "rust",
+      "kind": "similar",
+      "label": "枚举与模式匹配",
+      "detail": "两者都能用关联数据的枚举和模式匹配建模，但内存及类型语义不同。",
+      "refs": [
+        "swiftsyntax",
+        "rust"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e37",
+      "source": "objc",
+      "target": "swift",
+      "kind": "ecosystem",
+      "label": "Apple 混编",
+      "detail": "Swift 可以与 Objective-C API 互通，主要用于 Apple 生态。",
+      "refs": [
+        "swift"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e38",
+      "source": "c",
+      "target": "swift",
+      "kind": "ecosystem",
+      "label": "C API 互通",
+      "detail": "Swift 默认支持导入 C API。",
+      "refs": [
+        "swift"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e39",
+      "source": "cpp",
+      "target": "swift",
+      "kind": "ecosystem",
+      "label": "受限双向互通",
+      "detail": "Swift 支持 C++ 互操作，受可导入/可导出的语言特征限制。",
+      "refs": [
+        "swift"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e40",
+      "source": "c",
+      "target": "cangjie",
+      "kind": "ecosystem",
+      "label": "C ABI / FFI",
+      "detail": "仓颉提供 C 语言互操作机制；本边只表达 FFI 联系。",
+      "refs": [
+        "cangjieffi"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e41",
+      "source": "cpp",
+      "target": "rust",
+      "kind": "influence",
+      "label": "RAII / 移动语义",
+      "detail": "Rust Reference 列出 C++ 的 RAII、引用、移动语义等影响。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e42",
+      "source": "ocaml",
+      "target": "rust",
+      "kind": "influence",
+      "label": "ADT / 模式匹配",
+      "detail": "Rust 借鉴 ML/OCaml 的代数数据类型、模式匹配和推断思路。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e43",
+      "source": "sml",
+      "target": "rust",
+      "kind": "influence",
+      "label": "类型与匹配",
+      "detail": "Rust Reference 将 SML 与 OCaml 并列为相关灵感来源。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e44",
+      "source": "haskell",
+      "target": "rust",
+      "kind": "influence",
+      "label": "类型类思路",
+      "detail": "Rust 设计受到 Haskell 类型类等启发；traits 并不等同于类型类。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e45",
+      "source": "cyclone",
+      "target": "rust",
+      "kind": "influence",
+      "label": "区域内存思路",
+      "detail": "历史上的区域内存管理研究是灵感之一，不表示机制完全相同。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e46",
+      "source": "erlang",
+      "target": "rust",
+      "kind": "influence",
+      "label": "消息与容错思路",
+      "detail": "Rust Reference 列出 Erlang 的消息传递等历史影响；部分早期设计已移除。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e47",
+      "source": "scheme",
+      "target": "rust",
+      "kind": "influence",
+      "label": "卫生宏",
+      "detail": "Rust Reference 列出的卫生宏设计来源。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e48",
+      "source": "ruby",
+      "target": "rust",
+      "kind": "influence",
+      "label": "闭包语法",
+      "detail": "Rust Reference 列出 Ruby 的闭包语法等历史影响。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e49",
+      "source": "csharp",
+      "target": "rust",
+      "kind": "influence",
+      "label": "属性标注",
+      "detail": "Rust Reference 列出 C# attributes 的影响。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e50",
+      "source": "swift",
+      "target": "rust",
+      "kind": "influence",
+      "label": "可选值绑定",
+      "detail": "Rust Reference 列出 optional bindings 的设计影响。",
+      "refs": [
+        "rust"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e51",
+      "source": "c",
+      "target": "rust",
+      "kind": "ecosystem",
+      "label": "C ABI / FFI",
+      "detail": "Rust 可通过 extern C 等边界与 C 库连接；FFI 需处理不安全边界。",
+      "refs": [
+        "rustffi"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e52",
+      "source": "c",
+      "target": "go",
+      "kind": "influence",
+      "label": "基础语法",
+      "detail": "Go FAQ 将 Go 的基础语法放在 C 家族中。",
+      "refs": [
+        "go"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e53",
+      "source": "pascal",
+      "target": "go",
+      "kind": "influence",
+      "label": "声明与包",
+      "detail": "Go FAQ 提及 Pascal/Modula/Oberon 家族对声明及包组织的影响。",
+      "refs": [
+        "go"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e54",
+      "source": "modula",
+      "target": "go",
+      "kind": "influence",
+      "label": "声明与包",
+      "detail": "此处对应 Modula/Oberon 传统，不表示 Go 是其直接派生。",
+      "refs": [
+        "go"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e55",
+      "source": "c",
+      "target": "go",
+      "kind": "ecosystem",
+      "label": "cgo",
+      "detail": "Go 可经 cgo 调用 C；不代表可直接导入任意 C++ API。",
+      "refs": [
+        "go"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e56",
+      "source": "c",
+      "target": "zig",
+      "kind": "ecosystem",
+      "label": "C 头文件与 ABI",
+      "detail": "Zig 支持与 C 头文件、库及 ABI 协作。",
+      "refs": [
+        "zig"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e57",
+      "source": "c",
+      "target": "d",
+      "kind": "ecosystem",
+      "label": "C 兼容接口",
+      "detail": "D 可调用 C 接口。",
+      "refs": [
+        "d"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e58",
+      "source": "cpp",
+      "target": "d",
+      "kind": "ecosystem",
+      "label": "部分 C++ 互通",
+      "detail": "D 提供 C++ 互操作，存在语言特征及 ABI 限制。",
+      "refs": [
+        "d"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e59",
+      "source": "cpp",
+      "target": "d",
+      "kind": "similar",
+      "label": "原生与 C 风格",
+      "detail": "语法及原生编程诉求有相似之处，不是 C++ 的超集。",
+      "refs": [
+        "d",
+        "cpp"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e60",
+      "source": "python",
+      "target": "nim",
+      "kind": "influence",
+      "label": "语法与表达力",
+      "detail": "Nim 官方将 Python 列为设计概念来源之一。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e61",
+      "source": "ada",
+      "target": "nim",
+      "kind": "influence",
+      "label": "语言设计概念",
+      "detail": "Nim 官方列出 Ada 的设计影响。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e62",
+      "source": "modula",
+      "target": "nim",
+      "kind": "influence",
+      "label": "语言设计概念",
+      "detail": "Nim 官方列出 Modula 的设计影响。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e63",
+      "source": "cpp",
+      "target": "nim",
+      "kind": "influence",
+      "label": "确定性资源管理",
+      "detail": "Nim 官方提及析构与移动语义受到 C++、Rust 的启发。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e64",
+      "source": "rust",
+      "target": "nim",
+      "kind": "influence",
+      "label": "析构与移动思路",
+      "detail": "Nim 官方提及 Rust 对其资源管理设计的影响。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e65",
+      "source": "nim",
+      "target": "c",
+      "kind": "compile",
+      "label": "编译后端",
+      "detail": "Nim 支持输出 C 代码；编译目标不等于祖先语言。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e66",
+      "source": "nim",
+      "target": "cpp",
+      "kind": "compile",
+      "label": "编译后端",
+      "detail": "Nim 支持输出 CPP 代码；编译目标不等于祖先语言。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e67",
+      "source": "nim",
+      "target": "js",
+      "kind": "compile",
+      "label": "编译后端",
+      "detail": "Nim 支持输出 JS 代码；编译目标不等于祖先语言。",
+      "refs": [
+        "nim"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e68",
+      "source": "asm",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "内联汇编 / 链接",
+      "detail": "以 GCC 扩展内联汇编等方式协作；ASM 在这里是指令集语言家族。",
+      "refs": [
+        "asm"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e69",
+      "source": "forth",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "C 接口",
+      "detail": "Gforth 实现支持调用 C 库；不表示所有 Forth 实现共享同一 FFI。",
+      "refs": [
+        "forth"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e70",
+      "source": "abc",
+      "target": "python",
+      "kind": "influence",
+      "label": "缩进与高层类型",
+      "detail": "Python 作者明确提到 ABC 的缩进及高层数据类型影响。",
+      "refs": [
+        "python"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e71",
+      "source": "modula",
+      "target": "python",
+      "kind": "influence",
+      "label": "异常机制",
+      "detail": "Python 作者明确提到 Modula-3 对异常语法与语义等的影响。",
+      "refs": [
+        "python"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e72",
+      "source": "python",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "扩展与嵌入",
+      "detail": "CPython 提供 C API；C/C++ 可扩展或嵌入 Python。",
+      "refs": [
+        "pythonffi"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e73",
+      "source": "python",
+      "target": "cpp",
+      "kind": "ecosystem",
+      "label": "原生扩展",
+      "detail": "C++ 可通过 CPython 接口及绑定层提供 Python 扩展。",
+      "refs": [
+        "pythonffi",
+        "cython"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e74",
+      "source": "python",
+      "target": "cython",
+      "kind": "derive",
+      "label": "Python 语言扩展",
+      "detail": "Cython 扩展 Python，增加静态类型与原生调用能力。",
+      "refs": [
+        "cython"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e75",
+      "source": "cython",
+      "target": "c",
+      "kind": "compile",
+      "label": "生成 C 扩展",
+      "detail": "Cython 可输出 C 代码，再由原生编译器构建扩展。",
+      "refs": [
+        "cython"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e76",
+      "source": "cython",
+      "target": "cpp",
+      "kind": "compile",
+      "label": "生成 C++ 扩展",
+      "detail": "Cython 也可生成 C++ 并包装 C++ 库。",
+      "refs": [
+        "cython"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e77",
+      "source": "python",
+      "target": "mojo",
+      "kind": "similar",
+      "label": "Python 风格语法",
+      "detail": "Mojo 官方介绍其熟悉的 Python 风格，同时强调系统能力；不等同于 Python 运行时。",
+      "refs": [
+        "mojo"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e78",
+      "source": "python",
+      "target": "mojo",
+      "kind": "ecosystem",
+      "label": "Python 互操作",
+      "detail": "Mojo 提供 Python 互操作。",
+      "refs": [
+        "mojo"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e79",
+      "source": "rust",
+      "target": "mojo",
+      "kind": "similar",
+      "label": "所有权与资源思路",
+      "detail": "Mojo 官方提及与 Rust 的共同之处；这里只做特征对照。",
+      "refs": [
+        "mojo"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e80",
+      "source": "cpp",
+      "target": "mojo",
+      "kind": "similar",
+      "label": "系统级能力",
+      "detail": "Mojo 官方提及与 C++ 的共同之处；并不说明继承 C++。",
+      "refs": [
+        "mojo"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e81",
+      "source": "python",
+      "target": "gdscript",
+      "kind": "similar",
+      "label": "缩进语法",
+      "detail": "Godot 官方明确：语法像 Python，但 GDScript 独立且不是基于 Python。",
+      "refs": [
+        "gdscript"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e82",
+      "source": "python",
+      "target": "starlark",
+      "kind": "derive",
+      "label": "受限 Python 方言",
+      "detail": "Starlark 是面向配置和扩展的 Python 方言；不是完整 Python。",
+      "refs": [
+        "starlark"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e83",
+      "source": "python",
+      "target": "coffee",
+      "kind": "similar",
+      "label": "缩进与简洁写法",
+      "detail": "对照缩进及表达式写法；CoffeeScript 的执行语义依托 JavaScript。",
+      "refs": [
+        "coffee",
+        "python"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e84",
+      "source": "python",
+      "target": "ruby",
+      "kind": "similar",
+      "label": "动态脚本与对象",
+      "detail": "两者都是动态、通用、面向对象语言，语法和对象机制并不相同。",
+      "refs": [
+        "python",
+        "ruby"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e85",
+      "source": "c",
+      "target": "julia",
+      "kind": "influence",
+      "label": "C 的性能目标",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e86",
+      "source": "ruby",
+      "target": "julia",
+      "kind": "influence",
+      "label": "Ruby 的动态表达",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e87",
+      "source": "lisp",
+      "target": "julia",
+      "kind": "influence",
+      "label": "Lisp 的宏传统",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e88",
+      "source": "matlab",
+      "target": "julia",
+      "kind": "influence",
+      "label": "MATLAB 的数学表达",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e89",
+      "source": "python",
+      "target": "julia",
+      "kind": "influence",
+      "label": "Python 的通用性",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e90",
+      "source": "r",
+      "target": "julia",
+      "kind": "influence",
+      "label": "R 的统计体验",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e91",
+      "source": "perl",
+      "target": "julia",
+      "kind": "influence",
+      "label": "Perl 的文本处理",
+      "detail": "Julia 创始宣言将此语言的长处列为设计诉求；不是直接派生或兼容承诺。",
+      "refs": [
+        "julia"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e92",
+      "source": "julia",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "ccall / 原生库",
+      "detail": "Julia 可调用 C ABI 的原生函数。",
+      "refs": [
+        "juliaffi"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e93",
+      "source": "julia",
+      "target": "fortran",
+      "kind": "ecosystem",
+      "label": "数值库互通",
+      "detail": "Julia 可经 C ABI 等方式接入 Fortran 数值库；需适配调用约定。",
+      "refs": [
+        "juliaffi"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e94",
+      "source": "s",
+      "target": "r",
+      "kind": "derive",
+      "label": "S 的另一种实现",
+      "detail": "R 官方将 R 描述为 S 的另一种实现，存在重要差异。",
+      "refs": [
+        "r"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e95",
+      "source": "scheme",
+      "target": "r",
+      "kind": "influence",
+      "label": "词法作用域",
+      "detail": "R FAQ 讨论 R 受到 Scheme 等语言的词法作用域启发。",
+      "refs": [
+        "rfaq"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e96",
+      "source": "r",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "原生数值扩展",
+      "detail": "R 官方说明可链接并调用 C、C++ 和 Fortran 代码。",
+      "refs": [
+        "r"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e97",
+      "source": "r",
+      "target": "cpp",
+      "kind": "ecosystem",
+      "label": "原生数值扩展",
+      "detail": "R 官方说明可链接并调用 C、C++ 和 Fortran 代码。",
+      "refs": [
+        "r"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e98",
+      "source": "r",
+      "target": "fortran",
+      "kind": "ecosystem",
+      "label": "原生数值扩展",
+      "detail": "R 官方说明可链接并调用 C、C++ 和 Fortran 代码。",
+      "refs": [
+        "r"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e99",
+      "source": "matlab",
+      "target": "octave",
+      "kind": "similar",
+      "label": "大量语法兼容",
+      "detail": "Octave 以大量兼容 MATLAB 语法为目标；不是完全等价实现。",
+      "refs": [
+        "octave"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e100",
+      "source": "matlab",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "MEX / 原生函数",
+      "detail": "MATLAB 可以通过 MEX 等机制调用原生代码。",
+      "refs": [
+        "matlab"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e101",
+      "source": "matlab",
+      "target": "cpp",
+      "kind": "ecosystem",
+      "label": "MEX / 原生函数",
+      "detail": "MATLAB 可以通过 MEX 等机制调用原生代码。",
+      "refs": [
+        "matlab"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e102",
+      "source": "matlab",
+      "target": "fortran",
+      "kind": "ecosystem",
+      "label": "MEX / 原生函数",
+      "detail": "MATLAB 可以通过 MEX 等机制调用原生代码。",
+      "refs": [
+        "matlab"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e103",
+      "source": "matlab",
+      "target": "python",
+      "kind": "ecosystem",
+      "label": "双向集成",
+      "detail": "MathWorks 提供 Python 与 MATLAB 的调用集成方案。",
+      "refs": [
+        "matlabpython"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e104",
+      "source": "sas",
+      "target": "python",
+      "kind": "ecosystem",
+      "label": "PROC PYTHON",
+      "detail": "SAS 支持在相应产品/版本中以 PROC PYTHON 集成 Python。",
+      "refs": [
+        "sas"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e105",
+      "source": "stata",
+      "target": "python",
+      "kind": "ecosystem",
+      "label": "Python 集成",
+      "detail": "Stata 提供 Python 集成接口。",
+      "refs": [
+        "stata"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e106",
+      "source": "wolfram",
+      "target": "python",
+      "kind": "ecosystem",
+      "label": "Python 客户端",
+      "detail": "Wolfram 提供官方 Python 客户端库。",
+      "refs": [
+        "wolfram"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e107",
+      "source": "q",
+      "target": "sql",
+      "kind": "similar",
+      "label": "q-sql 查询风格",
+      "detail": "q-sql 提供表查询表达；不是标准 SQL 的兼容实现。",
+      "refs": [
+        "q"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e108",
+      "source": "c",
+      "target": "js",
+      "kind": "similar",
+      "label": "C 风格控制语法",
+      "detail": "大括号、循环和运算符等语法相似；JS 具有不同的类型和对象语义。",
+      "refs": [
+        "js",
+        "java"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e109",
+      "source": "java",
+      "target": "js",
+      "kind": "similar",
+      "label": "部分外观与命名",
+      "detail": "名字与部分外观相似，不表示 JavaScript 派生自 Java。",
+      "refs": [
+        "js"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e110",
+      "source": "scheme",
+      "target": "js",
+      "kind": "influence",
+      "label": "函数式设计",
+      "detail": "JavaScript 早期设计受 Scheme 的函数传统影响。",
+      "refs": [
+        "js"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e111",
+      "source": "self",
+      "target": "js",
+      "kind": "influence",
+      "label": "原型对象模型",
+      "detail": "JavaScript 的原型式对象模型具有 Self 的设计来源。",
+      "refs": [
+        "js"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e112",
+      "source": "js",
+      "target": "ts",
+      "kind": "derive",
+      "label": "静态类型扩展",
+      "detail": "TypeScript 官方定义为建立在 JavaScript 之上的类型化语言。",
+      "refs": [
+        "ts"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e113",
+      "source": "ts",
+      "target": "js",
+      "kind": "compile",
+      "label": "擦除类型后输出",
+      "detail": "TypeScript 通常输出 JavaScript；不是另一种 JS 运行时。",
+      "refs": [
+        "ts"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e114",
+      "source": "php",
+      "target": "hack",
+      "kind": "derive",
+      "label": "类型化演进",
+      "detail": "Hack 从 PHP 传统发展，运行在 HHVM；不代表当前两者完全兼容。",
+      "refs": [
+        "hack"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e115",
+      "source": "c",
+      "target": "php",
+      "kind": "influence",
+      "label": "语法借鉴",
+      "detail": "PHP 官方 FAQ 明确列出 C、Java、Perl 的语法影响。",
+      "refs": [
+        "php"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e116",
+      "source": "java",
+      "target": "php",
+      "kind": "influence",
+      "label": "语法借鉴",
+      "detail": "PHP 官方 FAQ 明确列出 C、Java、Perl 的语法影响。",
+      "refs": [
+        "php"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e117",
+      "source": "perl",
+      "target": "php",
+      "kind": "influence",
+      "label": "语法借鉴",
+      "detail": "PHP 官方 FAQ 明确列出 C、Java、Perl 的语法影响。",
+      "refs": [
+        "php"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e118",
+      "source": "perl",
+      "target": "ruby",
+      "kind": "influence",
+      "label": "多范式设计",
+      "detail": "Ruby 官方介绍列出的设计灵感之一。",
+      "refs": [
+        "ruby"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e119",
+      "source": "smalltalk",
+      "target": "ruby",
+      "kind": "influence",
+      "label": "多范式设计",
+      "detail": "Ruby 官方介绍列出的设计灵感之一。",
+      "refs": [
+        "ruby"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e120",
+      "source": "ada",
+      "target": "ruby",
+      "kind": "influence",
+      "label": "多范式设计",
+      "detail": "Ruby 官方介绍列出的设计灵感之一。",
+      "refs": [
+        "ruby"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e121",
+      "source": "lisp",
+      "target": "ruby",
+      "kind": "influence",
+      "label": "多范式设计",
+      "detail": "Ruby 官方介绍列出的设计灵感之一。",
+      "refs": [
+        "ruby"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e122",
+      "source": "perl",
+      "target": "raku",
+      "kind": "derive",
+      "label": "Perl 6 的历史",
+      "detail": "Raku 来自 Perl 6 项目，后来以独立名称发展，不是 Perl 5 的兼容升级。",
+      "refs": [
+        "raku"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e123",
+      "source": "ruby",
+      "target": "crystal",
+      "kind": "influence",
+      "label": "Ruby 风格语法",
+      "detail": "Crystal 官方明确说明其语法受 Ruby 启发。",
+      "refs": [
+        "crystal"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e124",
+      "source": "crystal",
+      "target": "go",
+      "kind": "similar",
+      "label": "channel 并发",
+      "detail": "两者都有基于 channel 的并发接口，底层和语义并不完全相同。",
+      "refs": [
+        "crystal",
+        "go"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e125",
+      "source": "lua",
+      "target": "luau",
+      "kind": "derive",
+      "label": "渐进类型扩展",
+      "detail": "Luau 基于 Lua 5.1 演进；不完全包含后续 Lua 的所有特征。",
+      "refs": [
+        "luau"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e126",
+      "source": "lua",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "嵌入式 C API",
+      "detail": "Lua 提供嵌入宿主程序的 C API。",
+      "refs": [
+        "lua"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e127",
+      "source": "squirrel",
+      "target": "cpp",
+      "kind": "similar",
+      "label": "C/C++ 风格语法",
+      "detail": "Squirrel 的类和语法具有 C/C++ 风格；不是 C++ 方言。",
+      "refs": [
+        "squirrel"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e128",
+      "source": "squirrel",
+      "target": "lua",
+      "kind": "similar",
+      "label": "游戏嵌入脚本",
+      "detail": "二者均强调轻量级应用内嵌，语法和运行时并不相同。",
+      "refs": [
+        "squirrel",
+        "lua"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e129",
+      "source": "js",
+      "target": "actionscript",
+      "kind": "similar",
+      "label": "ECMAScript 亲缘",
+      "detail": "二者有 ECMAScript 规范背景；ActionScript 3 与现代 JS 并非完全相同。",
+      "refs": [
+        "actionscript"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e130",
+      "source": "coffee",
+      "target": "js",
+      "kind": "compile",
+      "label": "编译为 JS",
+      "detail": "CoffeeScript 编译为 JavaScript。",
+      "refs": [
+        "coffee"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e131",
+      "source": "elm",
+      "target": "js",
+      "kind": "compile",
+      "label": "编译为 JS",
+      "detail": "Elm 编译生成 JavaScript，用于 Web 应用。",
+      "refs": [
+        "elm"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e132",
+      "source": "haskell",
+      "target": "elm",
+      "kind": "similar",
+      "label": "纯函数式与 ADT",
+      "detail": "纯函数式、代数数据类型等特征相似；Elm 的类型系统与生态有不同取舍。",
+      "refs": [
+        "elm",
+        "haskell"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e133",
+      "source": "haskell",
+      "target": "purescript",
+      "kind": "similar",
+      "label": "类型类与函数式",
+      "detail": "PureScript 的外观与抽象风格类似 Haskell，但运行策略及类型细节不同。",
+      "refs": [
+        "purescript",
+        "haskell"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e134",
+      "source": "purescript",
+      "target": "js",
+      "kind": "compile",
+      "label": "JS 编译目标",
+      "detail": "PureScript 常用编译目标为 JavaScript。",
+      "refs": [
+        "purescript"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e135",
+      "source": "ocaml",
+      "target": "reason",
+      "kind": "derive",
+      "label": "另一种语法",
+      "detail": "Reason 为 OCaml 提供不同的表面语法及工具链。",
+      "refs": [
+        "reason"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e136",
+      "source": "ocaml",
+      "target": "rescript",
+      "kind": "influence",
+      "label": "ML 编译器传统",
+      "detail": "ReScript 源于 OCaml/BuckleScript 的历史与类型系统传统，已独立演进。",
+      "refs": [
+        "rescript"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e137",
+      "source": "rescript",
+      "target": "js",
+      "kind": "compile",
+      "label": "编译为 JS",
+      "detail": "ReScript 面向 JavaScript 代码与生态。",
+      "refs": [
+        "rescript"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e138",
+      "source": "rescript",
+      "target": "ts",
+      "kind": "ecosystem",
+      "label": "类型定义桥接",
+      "detail": "两者可通过 JS 边界及类型桥接工具协作；非源码互相兼容。",
+      "refs": [
+        "rescript",
+        "ts"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e139",
+      "source": "haxe",
+      "target": "js",
+      "kind": "compile",
+      "label": "多目标编译",
+      "detail": "Haxe 官方列出的编译目标之一；目标语言不是其祖先。",
+      "refs": [
+        "haxe"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e140",
+      "source": "haxe",
+      "target": "cpp",
+      "kind": "compile",
+      "label": "多目标编译",
+      "detail": "Haxe 官方列出的编译目标之一；目标语言不是其祖先。",
+      "refs": [
+        "haxe"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e141",
+      "source": "haxe",
+      "target": "java",
+      "kind": "compile",
+      "label": "多目标编译",
+      "detail": "Haxe 官方列出的编译目标之一；目标语言不是其祖先。",
+      "refs": [
+        "haxe"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e142",
+      "source": "haxe",
+      "target": "csharp",
+      "kind": "compile",
+      "label": "多目标编译",
+      "detail": "Haxe 官方列出的编译目标之一；目标语言不是其祖先。",
+      "refs": [
+        "haxe"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e143",
+      "source": "haxe",
+      "target": "python",
+      "kind": "compile",
+      "label": "多目标编译",
+      "detail": "Haxe 官方列出的编译目标之一；目标语言不是其祖先。",
+      "refs": [
+        "haxe"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e144",
+      "source": "haxe",
+      "target": "lua",
+      "kind": "compile",
+      "label": "多目标编译",
+      "detail": "Haxe 官方列出的编译目标之一；目标语言不是其祖先。",
+      "refs": [
+        "haxe"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e145",
+      "source": "dart",
+      "target": "js",
+      "kind": "compile",
+      "label": "Web 编译目标",
+      "detail": "Dart 可编译为 JavaScript；也有原生和 Wasm 目标。",
+      "refs": [
+        "dart"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e146",
+      "source": "kotlin",
+      "target": "js",
+      "kind": "compile",
+      "label": "Kotlin/JS",
+      "detail": "Kotlin 支持 JavaScript 编译目标，独立于 Kotlin/JVM。",
+      "refs": [
+        "kotlin"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e147",
+      "source": "scala",
+      "target": "js",
+      "kind": "compile",
+      "label": "Scala.js",
+      "detail": "Scala.js 使 Scala 面向 JavaScript 平台。",
+      "refs": [
+        "scala"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e148",
+      "source": "lisp",
+      "target": "commonlisp",
+      "kind": "derive",
+      "label": "Lisp 方言",
+      "detail": "Common Lisp 属于 Lisp 家族。",
+      "refs": [
+        "cl"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e149",
+      "source": "lisp",
+      "target": "scheme",
+      "kind": "derive",
+      "label": "Lisp 方言",
+      "detail": "Scheme 属于 Lisp 家族。",
+      "refs": [
+        "scheme"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e150",
+      "source": "scheme",
+      "target": "racket",
+      "kind": "derive",
+      "label": "Scheme 传统",
+      "detail": "Racket 从 Scheme 传统发展为语言构建平台。",
+      "refs": [
+        "racket"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e151",
+      "source": "lisp",
+      "target": "clojure",
+      "kind": "derive",
+      "label": "JVM 上的 Lisp",
+      "detail": "Clojure 官方明确将其定位为 Lisp。",
+      "refs": [
+        "clojure"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e152",
+      "source": "lisp",
+      "target": "autolisp",
+      "kind": "derive",
+      "label": "CAD 的 Lisp 方言",
+      "detail": "AutoLISP 是 AutoCAD 自动化的 Lisp 方言。",
+      "refs": [
+        "autolisp"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e153",
+      "source": "ml",
+      "target": "sml",
+      "kind": "derive",
+      "label": "ML 家族",
+      "detail": "Standard ML 是 ML 家族的重要标准化语言。",
+      "refs": [
+        "sml"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e154",
+      "source": "ml",
+      "target": "ocaml",
+      "kind": "derive",
+      "label": "ML / Caml 传统",
+      "detail": "OCaml 属于 ML/Caml 传统。",
+      "refs": [
+        "ocaml"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e155",
+      "source": "ml",
+      "target": "fsharp",
+      "kind": "derive",
+      "label": "ML 家族",
+      "detail": "F# 属于 ML 家族，并运行于 .NET。",
+      "refs": [
+        "fsharp"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e156",
+      "source": "ocaml",
+      "target": "fsharp",
+      "kind": "influence",
+      "label": "语法与核心设计",
+      "detail": "F# 从 OCaml/ML 传统吸取大量语法和核心设计。",
+      "refs": [
+        "fsharp"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e157",
+      "source": "ocaml",
+      "target": "haskell",
+      "kind": "similar",
+      "label": "ADT 与类型推断",
+      "detail": "都支持 ADT、模式匹配和静态类型推断；求值及效应模型不同。",
+      "refs": [
+        "ocaml",
+        "haskell"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e158",
+      "source": "prolog",
+      "target": "erlang",
+      "kind": "similar",
+      "label": "早期语法传统",
+      "detail": "Erlang 的早期实现及表面语法与 Prolog 有历史联系。",
+      "refs": [
+        "erlang"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e159",
+      "source": "erlang",
+      "target": "elixir",
+      "kind": "ecosystem",
+      "label": "BEAM / OTP",
+      "detail": "Elixir 运行于 Erlang 虚拟机，与 Erlang/OTP 库互通。",
+      "refs": [
+        "elixir"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e160",
+      "source": "ruby",
+      "target": "elixir",
+      "kind": "similar",
+      "label": "do/end 外观",
+      "detail": "部分语法外观容易联想到 Ruby，但 Elixir 的运行时和语义属另一体系。",
+      "refs": [
+        "ruby",
+        "elixir"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e161",
+      "source": "erlang",
+      "target": "gleam",
+      "kind": "ecosystem",
+      "label": "BEAM 互通",
+      "detail": "Gleam 可在 BEAM 运行并调用 Erlang 包。",
+      "refs": [
+        "gleam"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e162",
+      "source": "elixir",
+      "target": "gleam",
+      "kind": "ecosystem",
+      "label": "BEAM 包互通",
+      "detail": "Gleam 官方明确说明可使用 Elixir 包。",
+      "refs": [
+        "gleam"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e163",
+      "source": "gleam",
+      "target": "js",
+      "kind": "compile",
+      "label": "JS 编译目标",
+      "detail": "Gleam 另有 JavaScript 编译目标。",
+      "refs": [
+        "gleam"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e164",
+      "source": "rust",
+      "target": "gleam",
+      "kind": "similar",
+      "label": "fn / let 外观",
+      "detail": "fn、let、代数数据类型等外观相似，不表示相同内存模型。",
+      "refs": [
+        "gleam",
+        "rust"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e165",
+      "source": "prolog",
+      "target": "python",
+      "kind": "ecosystem",
+      "label": "Janus 接口",
+      "detail": "SWI-Prolog 的 Janus 接口支持 Prolog 与 Python 协作。",
+      "refs": [
+        "prolog"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e166",
+      "source": "sql",
+      "target": "plsql",
+      "kind": "derive",
+      "label": "Oracle 过程扩展",
+      "detail": "以 SQL 数据操作为基础，增加各自的过程式语法或方言特征；三者不完全兼容。",
+      "refs": [
+        "plsql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e167",
+      "source": "sql",
+      "target": "tsql",
+      "kind": "derive",
+      "label": "SQL Server 方言",
+      "detail": "以 SQL 数据操作为基础，增加各自的过程式语法或方言特征；三者不完全兼容。",
+      "refs": [
+        "tsql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e168",
+      "source": "sql",
+      "target": "plpgsql",
+      "kind": "derive",
+      "label": "PostgreSQL 过程语言",
+      "detail": "以 SQL 数据操作为基础，增加各自的过程式语法或方言特征；三者不完全兼容。",
+      "refs": [
+        "plpgsql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e169",
+      "source": "sql",
+      "target": "soql",
+      "kind": "similar",
+      "label": "SQL 风格子集",
+      "detail": "SOQL 的查询风格类似 SQL，但针对 Salesforce 对象，支持范围不同。",
+      "refs": [
+        "soql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e170",
+      "source": "apex",
+      "target": "soql",
+      "kind": "ecosystem",
+      "label": "内嵌查询",
+      "detail": "Apex 可直接使用 SOQL 查询 Salesforce 对象。",
+      "refs": [
+        "apex",
+        "soql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e171",
+      "source": "sql",
+      "target": "abap",
+      "kind": "ecosystem",
+      "label": "ABAP SQL",
+      "detail": "ABAP 提供内建 SQL 数据访问语句；ABAP 本身不是 SQL 的派生语言。",
+      "refs": [
+        "abap"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e172",
+      "source": "sql",
+      "target": "cobol",
+      "kind": "ecosystem",
+      "label": "嵌入式 SQL",
+      "detail": "COBOL 可通过嵌入式 SQL 等方案访问关系数据库。",
+      "refs": [
+        "cobol"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e173",
+      "source": "sql",
+      "target": "pli",
+      "kind": "ecosystem",
+      "label": "嵌入式 SQL",
+      "detail": "PL/I 可通过相应数据库预编译器使用嵌入式 SQL。",
+      "refs": [
+        "pli"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e174",
+      "source": "sql",
+      "target": "kql",
+      "kind": "similar",
+      "label": "查询对应写法",
+      "detail": "Microsoft 提供 SQL 与 Kusto 查询写法对照；KQL 不是 SQL 方言。",
+      "refs": [
+        "kql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e175",
+      "source": "sql",
+      "target": "cypher",
+      "kind": "similar",
+      "label": "声明式查询",
+      "detail": "都能声明式查询数据；SQL 主要针对关系数据，Cypher 针对属性图。",
+      "refs": [
+        "cypher"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e176",
+      "source": "sql",
+      "target": "graphql",
+      "kind": "similar",
+      "label": "查询用途对照",
+      "detail": "都使用声明式查询，但 GraphQL 面向 API 数据图，不是 SQL 方言。",
+      "refs": [
+        "graphql"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e177",
+      "source": "js",
+      "target": "graphql",
+      "kind": "ecosystem",
+      "label": "JS 参考实现",
+      "detail": "GraphQL.js 是 JavaScript 的 GraphQL 实现；不是说 GraphQL 只能配 JS。",
+      "refs": [
+        "graphql"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e178",
+      "source": "m",
+      "target": "dax",
+      "kind": "ecosystem",
+      "label": "Power BI 分工",
+      "detail": "M 处理数据获取与转换，DAX 处理模型计算；只是同产品生态。",
+      "refs": [
+        "m",
+        "dax"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e179",
+      "source": "dax",
+      "target": "sql",
+      "kind": "similar",
+      "label": "分析与聚合",
+      "detail": "数据分析和聚合任务可对照，表达式与查询语义不同。",
+      "refs": [
+        "dax",
+        "tsql"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e180",
+      "source": "sh",
+      "target": "bash",
+      "kind": "derive",
+      "label": "Bourne 兼容扩展",
+      "detail": "Bash 继承并扩展 Bourne shell 传统，不等于只包含 POSIX sh。",
+      "refs": [
+        "bash"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e181",
+      "source": "sh",
+      "target": "zsh",
+      "kind": "influence",
+      "label": "Bourne shell 传统",
+      "detail": "Zsh 属于 Unix shell 传统；不能假定所有 sh 脚本无条件兼容。",
+      "refs": [
+        "zsh"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e182",
+      "source": "bash",
+      "target": "zsh",
+      "kind": "similar",
+      "label": "命令与展开",
+      "detail": "交互式命令和许多展开语法相似，数组、选项等细节不同。",
+      "refs": [
+        "bash",
+        "zsh"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e183",
+      "source": "sh",
+      "target": "powershell",
+      "kind": "similar",
+      "label": "管道外观",
+      "detail": "都使用管道；传统 shell 主要传字节/文本，PowerShell 传 .NET 对象。",
+      "refs": [
+        "powershell"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e184",
+      "source": "awk",
+      "target": "perl",
+      "kind": "similar",
+      "label": "文本与记录处理",
+      "detail": "文本处理、模式匹配及单行程序用途相近；语言机制不同。",
+      "refs": [
+        "awk",
+        "perl"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e185",
+      "source": "tcl",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "嵌入式 C API",
+      "detail": "Tcl 可嵌入 C 应用并通过 C API 扩展。",
+      "refs": [
+        "tcl"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e186",
+      "source": "rpg",
+      "target": "cobol",
+      "kind": "ecosystem",
+      "label": "IBM i / ILE",
+      "detail": "IBM i 中可用混合语言程序协作；不是共同语法或派生关系。",
+      "refs": [
+        "ibm"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e187",
+      "source": "c",
+      "target": "rpg",
+      "kind": "ecosystem",
+      "label": "IBM i / ILE",
+      "detail": "相应 ILE 工具链支持跨语言程序组合。",
+      "refs": [
+        "ibm"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e188",
+      "source": "cpp",
+      "target": "cuda",
+      "kind": "derive",
+      "label": "CUDA 扩展",
+      "detail": "CUDA C++ 在 C++ 上增加 GPU 执行和内存等机制。",
+      "refs": [
+        "cuda"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e189",
+      "source": "c",
+      "target": "opencl",
+      "kind": "derive",
+      "label": "C99 基础扩展",
+      "detail": "OpenCL C 基于 C99 并增加设备内核相关约束和能力。",
+      "refs": [
+        "opencl"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e190",
+      "source": "verilog",
+      "target": "systemverilog",
+      "kind": "derive",
+      "label": "设计与验证扩展",
+      "detail": "SystemVerilog 对 Verilog 加入类型、接口、断言和验证机制等。",
+      "refs": [
+        "sv"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e191",
+      "source": "vhdl",
+      "target": "verilog",
+      "kind": "ecosystem",
+      "label": "混合 HDL 仿真",
+      "detail": "支持相应功能的 EDA 工具可以做混合语言设计与仿真。",
+      "refs": [
+        "hdl"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e192",
+      "source": "vhdl",
+      "target": "ada",
+      "kind": "similar",
+      "label": "强类型与声明外观",
+      "detail": "类型声明、块结构等外观可类比；不以此断言完整历史继承。",
+      "refs": [
+        "hdl"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e193",
+      "source": "c",
+      "target": "verilog",
+      "kind": "similar",
+      "label": "部分运算与控制外观",
+      "detail": "仅比较部分运算符与控制结构外观；Verilog 描述并行硬件。",
+      "refs": [
+        "hdl",
+        "java"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e194",
+      "source": "pascal",
+      "target": "st",
+      "kind": "similar",
+      "label": "结构化文本外观",
+      "detail": "PLC ST 的 IF、类型与语句块结构可与 Pascal 风格对照。",
+      "refs": [
+        "st"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e195",
+      "source": "st",
+      "target": "ladder",
+      "kind": "ecosystem",
+      "label": "同一 PLC 工程",
+      "detail": "IEC 61131-3 工程可结合不同实现语言的程序组织单元，具体以工具支持为准。",
+      "refs": [
+        "plc"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e196",
+      "source": "st",
+      "target": "fbd",
+      "kind": "ecosystem",
+      "label": "同一 PLC 工程",
+      "detail": "IEC 61131-3 工程可结合不同实现语言的程序组织单元，具体以工具支持为准。",
+      "refs": [
+        "plc"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e197",
+      "source": "ladder",
+      "target": "fbd",
+      "kind": "ecosystem",
+      "label": "同一 PLC 工程",
+      "detail": "IEC 61131-3 工程可结合不同实现语言的程序组织单元，具体以工具支持为准。",
+      "refs": [
+        "plc"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e198",
+      "source": "labview",
+      "target": "c",
+      "kind": "ecosystem",
+      "label": "共享库调用",
+      "detail": "LabVIEW 可通过调用库函数等机制使用 C/C++ 动态库。",
+      "refs": [
+        "labview"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e199",
+      "source": "cpp",
+      "target": "solidity",
+      "kind": "influence",
+      "label": "官方列出的影响",
+      "detail": "Solidity 官方明确列出 C++、Python 与 JavaScript 的设计影响。",
+      "refs": [
+        "solidity"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e200",
+      "source": "python",
+      "target": "solidity",
+      "kind": "influence",
+      "label": "官方列出的影响",
+      "detail": "Solidity 官方明确列出 C++、Python 与 JavaScript 的设计影响。",
+      "refs": [
+        "solidity"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e201",
+      "source": "js",
+      "target": "solidity",
+      "kind": "influence",
+      "label": "官方列出的影响",
+      "detail": "Solidity 官方明确列出 C++、Python 与 JavaScript 的设计影响。",
+      "refs": [
+        "solidity"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e202",
+      "source": "python",
+      "target": "vyper",
+      "kind": "similar",
+      "label": "Python 风格语法",
+      "detail": "Vyper 官方定位为 Pythonic 合约语言；不是 Python 的执行环境。",
+      "refs": [
+        "vyper"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e203",
+      "source": "solidity",
+      "target": "vyper",
+      "kind": "ecosystem",
+      "label": "同为 EVM 合约",
+      "detail": "二者都可用于 EVM 合约，语法、特征及生成字节码不同。",
+      "refs": [
+        "solidity",
+        "vyper"
+      ],
+      "basis": "官方文档／作者资料"
+    },
+    {
+      "id": "e204",
+      "source": "move",
+      "target": "rust",
+      "kind": "similar",
+      "label": "资源与线性约束",
+      "detail": "两者均强调受约束的资源使用；只作设计特征对照，所有权机制不等价。",
+      "refs": [
+        "move",
+        "rust"
+      ],
+      "basis": "特征对照／整理"
+    },
+    {
+      "id": "e205",
+      "source": "move",
+      "target": "solidity",
+      "kind": "similar",
+      "label": "合约用途对照",
+      "detail": "都用于链上合约，但虚拟机、资源及状态模型不同，不是源码互通。",
+      "refs": [
+        "move",
+        "solidity"
+      ],
+      "basis": "特征对照／整理"
+    }
+  ],
+  "sources": {
+    "rust": {
+      "title": "Rust Reference / Influences",
+      "url": "https://doc.rust-lang.org/reference/influences.html"
+    },
+    "rustffi": {
+      "title": "Rust Reference / External blocks",
+      "url": "https://doc.rust-lang.org/reference/items/external-blocks.html"
+    },
+    "go": {
+      "title": "Go FAQ / Origins",
+      "url": "https://go.dev/doc/faq#ancestors"
+    },
+    "c": {
+      "title": "Dennis Ritchie / The Development of the C Language",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html"
+    },
+    "cpp": {
+      "title": "Bjarne Stroustrup / C++ FAQ",
+      "url": "https://www.stroustrup.com/bs_faq.html"
+    },
+    "java": {
+      "title": "Java Language Specification / Introduction",
+      "url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-1.html"
+    },
+    "kotlin": {
+      "title": "Kotlin FAQ",
+      "url": "https://kotlinlang.org/docs/faq.html"
+    },
+    "kotlinsyntax": {
+      "title": "Kotlin Basic Syntax",
+      "url": "https://kotlinlang.org/docs/basic-syntax.html"
+    },
+    "csharp": {
+      "title": "Microsoft / Tips for Java developers learning C#",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tips-for-java-developers"
+    },
+    "clr": {
+      "title": "Microsoft / Language independence and interoperability",
+      "url": "https://learn.microsoft.com/en-us/dotnet/standard/language-independence"
+    },
+    "swift": {
+      "title": "Swift / C++ and Objective-C interoperability",
+      "url": "https://www.swift.org/documentation/cxx-interop/"
+    },
+    "swiftsyntax": {
+      "title": "Swift / A Swift Tour",
+      "url": "https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html"
+    },
+    "cangjie": {
+      "title": "仓颉 / 开发指南",
+      "url": "https://docs.cangjie-lang.cn/cjnative/user_manual/source_zh_cn/basic_programming_concepts/function.html"
+    },
+    "cangjieffi": {
+      "title": "仓颉 / C 互操作",
+      "url": "https://docs.cangjie-lang.cn/docs/1.1.0/dev-guide/source_zh_cn/FFI/cangjie-c.html"
+    },
+    "python": {
+      "title": "Python / General FAQ",
+      "url": "https://docs.python.org/3/faq/general.html"
+    },
+    "pythonffi": {
+      "title": "Python / Extending and Embedding",
+      "url": "https://docs.python.org/3/extending/index.html"
+    },
+    "julia": {
+      "title": "Julia / Why We Created Julia",
+      "url": "https://julialang.org/blog/2012/02/why-we-created-julia/"
+    },
+    "juliaffi": {
+      "title": "Julia / Calling C and Fortran Code",
+      "url": "https://docs.julialang.org/en/v1/manual/calling-c-and-fortran-code/"
+    },
+    "r": {
+      "title": "R / What is R?",
+      "url": "https://www.r-project.org/about.html"
+    },
+    "rfaq": {
+      "title": "R FAQ / Differences between R and S",
+      "url": "https://cran.r-project.org/doc/FAQ/R-FAQ.html"
+    },
+    "octave": {
+      "title": "GNU Octave / About",
+      "url": "https://octave.org/about"
+    },
+    "matlab": {
+      "title": "MathWorks / Calling C and Fortran from MATLAB",
+      "url": "https://www.mathworks.com/help/matlab/calling-c-and-fortran-programs.html"
+    },
+    "matlabpython": {
+      "title": "MathWorks / Python with MATLAB",
+      "url": "https://www.mathworks.com/products/matlab/matlab-and-python.html"
+    },
+    "sas": {
+      "title": "SAS / PROC PYTHON",
+      "url": "https://documentation.sas.com/doc/en/pgmsascdc/9.4_3.5/proc/n1swmtygxeubqen1eo5lg64ovm0x.htm"
+    },
+    "stata": {
+      "title": "Stata / Python integration",
+      "url": "https://www.stata.com/features/overview/python-integration/"
+    },
+    "mojo": {
+      "title": "Modular / Mojo language basics",
+      "url": "https://docs.modular.com/mojo/manual/basics/"
+    },
+    "cython": {
+      "title": "Cython / About",
+      "url": "https://cython.org/"
+    },
+    "wolfram": {
+      "title": "Wolfram Client Library for Python",
+      "url": "https://reference.wolfram.com/language/WolframClientForPython/"
+    },
+    "q": {
+      "title": "KX / q-sql",
+      "url": "https://code.kx.com/q/basics/qsql/"
+    },
+    "js": {
+      "title": "Allen Wirfs-Brock & Brendan Eich / JavaScript: the First 20 Years",
+      "url": "https://zenodo.org/records/4960086"
+    },
+    "ts": {
+      "title": "TypeScript / Official overview",
+      "url": "https://www.typescriptlang.org/"
+    },
+    "php": {
+      "title": "PHP / General Information",
+      "url": "https://www.php.net/manual/en/faq.general.php"
+    },
+    "ruby": {
+      "title": "Ruby / About",
+      "url": "https://www.ruby-lang.org/en/about/"
+    },
+    "perl": {
+      "title": "Perl / perl",
+      "url": "https://perldoc.perl.org/perl"
+    },
+    "raku": {
+      "title": "Raku / FAQ",
+      "url": "https://docs.raku.org/language/faq"
+    },
+    "lua": {
+      "title": "Lua / Reference Manual",
+      "url": "https://www.lua.org/manual/5.4/"
+    },
+    "luau": {
+      "title": "Luau / Official overview",
+      "url": "https://luau.org/"
+    },
+    "crystal": {
+      "title": "Crystal / Official overview",
+      "url": "https://crystal-lang.org/"
+    },
+    "nim": {
+      "title": "Nim / Official overview",
+      "url": "https://nim-lang.org/"
+    },
+    "zig": {
+      "title": "Zig / Language Reference",
+      "url": "https://ziglang.org/documentation/master/"
+    },
+    "d": {
+      "title": "D / Interfacing to C++",
+      "url": "https://dlang.org/spec/cpp_interface.html"
+    },
+    "delphi": {
+      "title": "Embarcadero / Delphi Language Guide",
+      "url": "https://docwiki.embarcadero.com/RADStudio/en/Delphi_Language_Guide_Index"
+    },
+    "pascal": {
+      "title": "Free Pascal / Introduction",
+      "url": "https://www.freepascal.org/docs-html/ref/ref.html"
+    },
+    "objc": {
+      "title": "Apple / The Objective-C Programming Language",
+      "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ObjectiveC/Introduction/introObjectiveC.html"
+    },
+    "asm": {
+      "title": "GCC / Extended Asm",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Extended-Asm.html"
+    },
+    "forth": {
+      "title": "Gforth / C Interface",
+      "url": "https://gforth.org/manual/C-Interface.html"
+    },
+    "haxe": {
+      "title": "Haxe / Compiler Targets",
+      "url": "https://haxe.org/documentation/introduction/compiler-targets.html"
+    },
+    "actionscript": {
+      "title": "AIR / ActionScript overview",
+      "url": "https://airsdk.dev/docs/development/introduction-to-air/introduction-to-actionscript-3.0"
+    },
+    "coffee": {
+      "title": "CoffeeScript / Official overview",
+      "url": "https://coffeescript.org/"
+    },
+    "elm": {
+      "title": "Elm / Official Guide",
+      "url": "https://guide.elm-lang.org/"
+    },
+    "purescript": {
+      "title": "PureScript / Official overview",
+      "url": "https://www.purescript.org/"
+    },
+    "rescript": {
+      "title": "ReScript / BuckleScript and Reason rebranding",
+      "url": "https://rescript-lang.org/blog/bucklescript-is-rebranding/"
+    },
+    "reason": {
+      "title": "Reason / What is Reason?",
+      "url": "https://reasonml.github.io/docs/en/what-and-why"
+    },
+    "hack": {
+      "title": "Hack / Introduction",
+      "url": "https://docs.hhvm.com/hack/"
+    },
+    "gdscript": {
+      "title": "Godot / GDScript reference",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html"
+    },
+    "squirrel": {
+      "title": "Squirrel / Official overview",
+      "url": "https://squirrel-lang.org/"
+    },
+    "scala": {
+      "title": "Scala / Official overview",
+      "url": "https://www.scala-lang.org/"
+    },
+    "groovy": {
+      "title": "Groovy / Differences from Java",
+      "url": "https://groovy-lang.org/differences.html"
+    },
+    "dart": {
+      "title": "Dart / Overview",
+      "url": "https://dart.dev/overview"
+    },
+    "fsharp": {
+      "title": "Microsoft / F# Tools and Resources",
+      "url": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2011/april/msdn-magazine-toolbox-fsharp-tools-and-resources"
+    },
+    "vb": {
+      "title": "Microsoft / Visual Basic language strategy",
+      "url": "https://learn.microsoft.com/en-us/dotnet/visual-basic/getting-started/strategy"
+    },
+    "apex": {
+      "title": "Salesforce / Introduction to Apex for Java Developers",
+      "url": "https://developer.salesforce.com/blogs/2022/09/an-introduction-to-apex-for-java-developers"
+    },
+    "clojure": {
+      "title": "Clojure / Rationale",
+      "url": "https://clojure.org/about/rationale"
+    },
+    "racket": {
+      "title": "Racket / The Racket Guide",
+      "url": "https://docs.racket-lang.org/guide/"
+    },
+    "scheme": {
+      "title": "R7RS Scheme report",
+      "url": "https://small.r7rs.org/attachment/r7rs.pdf"
+    },
+    "cl": {
+      "title": "Common Lisp HyperSpec / Introduction",
+      "url": "https://www.lispworks.com/documentation/HyperSpec/Body/01_ab.htm"
+    },
+    "sml": {
+      "title": "Standard ML / Official resources",
+      "url": "https://smlfamily.github.io/"
+    },
+    "ocaml": {
+      "title": "OCaml / History",
+      "url": "https://ocaml.org/about"
+    },
+    "haskell": {
+      "title": "Haskell / Official overview",
+      "url": "https://www.haskell.org/"
+    },
+    "erlang": {
+      "title": "Erlang / FAQ",
+      "url": "https://www.erlang.org/faq/introduction.html"
+    },
+    "elixir": {
+      "title": "Elixir / Official overview",
+      "url": "https://elixir-lang.org/"
+    },
+    "gleam": {
+      "title": "Gleam / Official overview",
+      "url": "https://gleam.run/"
+    },
+    "prolog": {
+      "title": "SWI-Prolog / Janus Python interface",
+      "url": "https://www.swi-prolog.org/pldoc/man?section=janus"
+    },
+    "plsql": {
+      "title": "Oracle / Overview of PL/SQL",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html"
+    },
+    "tsql": {
+      "title": "Microsoft / Transact-SQL Reference",
+      "url": "https://learn.microsoft.com/en-us/sql/t-sql/language-reference"
+    },
+    "plpgsql": {
+      "title": "PostgreSQL / PL/pgSQL overview",
+      "url": "https://www.postgresql.org/docs/current/plpgsql-overview.html"
+    },
+    "dax": {
+      "title": "Microsoft / DAX overview",
+      "url": "https://learn.microsoft.com/en-us/dax/dax-overview"
+    },
+    "m": {
+      "title": "Microsoft / Power Query M specification",
+      "url": "https://learn.microsoft.com/en-us/powerquery-m/power-query-m-language-specification"
+    },
+    "kql": {
+      "title": "Microsoft / SQL to Kusto cheat sheet",
+      "url": "https://learn.microsoft.com/en-us/kusto/query/sql-cheat-sheet"
+    },
+    "cypher": {
+      "title": "Neo4j / Cypher introduction",
+      "url": "https://neo4j.com/docs/cypher-manual/current/introduction/"
+    },
+    "graphql": {
+      "title": "GraphQL / GraphQL.js",
+      "url": "https://www.graphql-js.org/docs/"
+    },
+    "soql": {
+      "title": "Salesforce / SOQL",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql.htm"
+    },
+    "bash": {
+      "title": "GNU Bash / What is Bash?",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/What-is-Bash_003f.html"
+    },
+    "zsh": {
+      "title": "Zsh / Introduction",
+      "url": "https://zsh.sourceforge.io/Intro/intro_1.html"
+    },
+    "powershell": {
+      "title": "Microsoft / PowerShell overview",
+      "url": "https://learn.microsoft.com/en-us/powershell/scripting/overview"
+    },
+    "awk": {
+      "title": "GNU AWK / History",
+      "url": "https://www.gnu.org/software/gawk/manual/html_node/History.html"
+    },
+    "tcl": {
+      "title": "Tcl / C API",
+      "url": "https://www.tcl-lang.org/man/tcl8.6/TclLib/contents.htm"
+    },
+    "vba": {
+      "title": "Microsoft / VBA overview",
+      "url": "https://learn.microsoft.com/en-us/office/vba/library-reference/concepts/getting-started-with-vba-in-office"
+    },
+    "starlark": {
+      "title": "Bazel / Starlark language",
+      "url": "https://github.com/bazelbuild/starlark"
+    },
+    "autolisp": {
+      "title": "Autodesk / About AutoLISP",
+      "url": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=GUID-BAF6E2AF-5AD7-4F57-BBC3-3828E4C07736"
+    },
+    "ibm": {
+      "title": "IBM / Mixed-language applications",
+      "url": "https://www.ibm.com/docs/en/i/7.5.0?topic=concepts-mixed-language-programming"
+    },
+    "cobol": {
+      "title": "IBM / COBOL and SQL",
+      "url": "https://www.ibm.com/docs/en/db2-for-zos/13.0.0?topic=languages-cobol"
+    },
+    "abap": {
+      "title": "SAP / ABAP SQL glossary",
+      "url": "https://help.sap.com/docs/abap-cloud/abap-keywords/abap-sql-glossary"
+    },
+    "pli": {
+      "title": "IBM / PL/I SQL programming",
+      "url": "https://www.ibm.com/docs/en/db2-for-zos/13.0.0?topic=languages-pli"
+    },
+    "cuda": {
+      "title": "NVIDIA / CUDA C++ Programming Guidelines",
+      "url": "https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/cudaguideV3.0.1.pdf"
+    },
+    "opencl": {
+      "title": "Khronos / OpenCL C Specification",
+      "url": "https://registry.khronos.org/OpenCL/specs/3.0-unified/html/OpenCL_C.html"
+    },
+    "sv": {
+      "title": "AMD / SystemVerilog support",
+      "url": "https://docs.amd.com/r/en-US/ug901-vivado-synthesis/SystemVerilog-Support"
+    },
+    "hdl": {
+      "title": "AMD / Mixed-Language Simulation",
+      "url": "https://docs.amd.com/r/en-US/ug900-vivado-logic-simulation/Mixed-Language-Simulation"
+    },
+    "st": {
+      "title": "Beckhoff / Structured Text",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2526757515.html"
+    },
+    "plc": {
+      "title": "CODESYS / Implementation Languages",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_struct_reference_programming_languages.html"
+    },
+    "labview": {
+      "title": "NI / Calling C/C++ DLLs from LabVIEW",
+      "url": "https://www.ni.com/en/support/documentation/supplemental/06/calling-c-c---dlls-from-labview.html"
+    },
+    "solidity": {
+      "title": "Solidity / Introduction",
+      "url": "https://docs.soliditylang.org/en/latest/"
+    },
+    "vyper": {
+      "title": "Vyper / Introduction",
+      "url": "https://docs.vyperlang.org/en/stable/"
+    },
+    "move": {
+      "title": "Move / The Move Book",
+      "url": "https://move-language.github.io/move/introduction.html"
+    }
+  },
+  "types": {
+    "derive": {
+      "name": "派生 / 扩展",
+      "directed": true,
+      "color": "#79abff",
+      "dash": ""
+    },
+    "influence": {
+      "name": "设计借鉴",
+      "directed": true,
+      "color": "#eab479",
+      "dash": "8 5"
+    },
+    "similar": {
+      "name": "特征相似",
+      "directed": false,
+      "color": "#c5a1fc",
+      "dash": "3 5"
+    },
+    "ecosystem": {
+      "name": "互通 / 同生态",
+      "directed": false,
+      "color": "#6ed6bd",
+      "dash": "11 4 3 4"
+    },
+    "compile": {
+      "name": "编译输出",
+      "directed": true,
+      "color": "#9ba8bc",
+      "dash": "5 4"
+    }
+  },
+  "scope": "覆盖工业界通用语言、行业 DSL、方言、存量系统语言，并补充历史参照。精选主要关系，不是语言或连线的穷尽清单。",
+  "cautions": [
+    "用途分区便于浏览，不代表互斥分类；许多语言跨领域。",
+    "特征相似是定性对照，不是相似度评分或历史继承结论。",
+    "同生态、编译输出不等于语法兼容；FFI 和混编通常存在工具链及特征限制。",
+    "历史源头区含语言家族、研究语言和历史语言；Smalltalk 等也仍有工业应用。"
+  ],
+  "groupColors": {
+    "systems": "#6adcc0",
+    "apps": "#8eafff",
+    "web": "#f0ba78",
+    "science": "#ef95b6",
+    "functional": "#bb9ef5",
+    "query": "#75c4e8",
+    "automation": "#c5d88d",
+    "industry": "#eda27d",
+    "history": "#94a1b8"
+  },
+  "groupCenters": {
+    "history": {
+      "x": -570,
+      "y": -540
+    },
+    "systems": {
+      "x": 0,
+      "y": -540
+    },
+    "apps": {
+      "x": 570,
+      "y": -540
+    },
+    "automation": {
+      "x": -570,
+      "y": 0
+    },
+    "functional": {
+      "x": 0,
+      "y": 0
+    },
+    "web": {
+      "x": 570,
+      "y": 0
+    },
+    "industry": {
+      "x": -570,
+      "y": 540
+    },
+    "science": {
+      "x": 0,
+      "y": 540
+    },
+    "query": {
+      "x": 570,
+      "y": 540
+    }
+  }
+}
